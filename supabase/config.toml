@@ -1,0 +1,32 @@
+[functions.create-technician]
+verify_jwt = false
+
+[functions.list-technicians]
+verify_jwt = false
+
+[functions.resend-technician-confirmation]
+verify_jwt = false
+
+[functions.complete-password-reset]
+verify_jwt = false
+
+[functions.create-client-with-unit]
+verify_jwt = false
+
+[functions.create-extinguisher]
+verify_jwt = false
+
+[functions.cleanup-company-data]
+verify_jwt = false
+
+[functions.delete-technician-auth-users]
+verify_jwt = false
+
+[functions.delete-technician]
+verify_jwt = false
+
+[functions.submit-trial-request]
+verify_jwt = false
+
+[functions.send-daily-operational-alerts]
+verify_jwt = false
